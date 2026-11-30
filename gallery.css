@@ -51,3 +51,20 @@ dialog{padding:clamp(24px,3vw,50px);background:#f5efe5;color:var(--ink);border:0
 @media(min-width:701px){#collection:not(.expanded) .featured figure{grid-template-rows:24svh auto}#collection:not(.expanded) .work.featured .art-frame{height:24svh}#collection:not(.expanded) .featured figcaption{min-height:50px}}
 @media(max-width:700px){#collection .featured figure{grid-template-rows:21svh auto}#collection .work.featured .art-frame{max-height:21svh}#collection .featured figcaption{min-height:80px}}
 @media(max-width:700px){#collection .work.featured .art-frame{height:18svh;width:calc(18svh * var(--ratio));max-width:100%}#collection .featured figure{grid-template-rows:18svh auto}#collection .featured figcaption{min-height:72px}.hero-inner{padding:14px 0}.hero-inner>p:not(.eyebrow){font-size:14px}.hero .btn{min-height:36px;padding:7px 10px}#collection{padding-top:15px}#collection .head{margin-bottom:12px}#collection .head h2{font-size:36px}}
+/* Portfolio flows from square canvases into the taller works. */
+#collection.expanded .works{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(25px,3vw,46px) clamp(18px,2.4vw,38px)}
+#collection.expanded .extra .art-frame{width:min(100%,calc(var(--hang)*var(--ratio,1)));align-self:end;justify-self:center}
+#collection.expanded .extra .art-frame:not(.mounted){width:100%;background:transparent;border:0;box-shadow:none;padding:0}
+#collection.expanded .extra figcaption{margin-top:13px}
+#collection.expanded .work-link figure{--hang:clamp(180px,19vw,300px)}
+#portfolio{padding-block:clamp(28px,3vw,50px)}
+#artist{padding-block:clamp(28px,3vw,50px)}
+.selection-section{padding-block:clamp(25px,3vw,48px)}
+.inquire{padding-block:clamp(28px,3.3vw,56px)}
+.social-block{padding-block:clamp(24px,2.8vw,44px)}
+.footer{padding-block:clamp(25px,2.7vw,45px)}
+.footer .copyright,.footer .policy-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px;align-items:center;font-size:12px}
+.footer .policy-links{margin-top:6px}
+.footer .footer-grid p{line-height:1.5}
+@media(max-width:700px){#collection.expanded .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}#collection.expanded .work-link figure{--hang:38vw}#portfolio,#artist,.selection-section,.inquire,.social-block{padding-block:28px}}
+@media(min-width:701px){#collection.expanded .work-link figure{--hang:min(19vw,22svh)}}
